@@ -1,0 +1,101 @@
+<?xml version="1.0"?>
+<gpx version="1.1" creator="NotSoFast Test Suite">
+    <!--
+    This GPX file simulates a bus route with varying speeds for testing.
+    To use: In Xcode, go to Product > Scheme > Edit Scheme > Run > Options > Core Location
+    and select "Allow Location Simulation" with this GPX file.
+    
+    The route simulates:
+    1. Starting stationary (0 km/h)
+    2. Accelerating through city streets (0-40 km/h)
+    3. Speeding on main road (50-65 km/h - over limit!)
+    4. Slowing for traffic (30-40 km/h)
+    5. Stopping at destination (0 km/h)
+    
+    Speed is calculated from distance/time between waypoints.
+    -->
+    
+    <!-- Stationary at bus stop - Tallinn, Estonia -->
+    <wpt lat="59.4370" lon="24.7536">
+        <time>2026-02-11T10:00:00Z</time>
+        <name>Bus Stop - Start</name>
+    </wpt>
+    
+    <!-- Slow start - 10 km/h -->
+    <wpt lat="59.4371" lon="24.7538">
+        <time>2026-02-11T10:00:05Z</time>
+        <name>Starting</name>
+    </wpt>
+    
+    <!-- Accelerating - 25 km/h -->
+    <wpt lat="59.4374" lon="24.7545">
+        <time>2026-02-11T10:00:10Z</time>
+        <name>Accelerating</name>
+    </wpt>
+    
+    <!-- City speed - 35 km/h -->
+    <wpt lat="59.4380" lon="24.7560">
+        <time>2026-02-11T10:00:15Z</time>
+        <name>City Street</name>
+    </wpt>
+    
+    <!-- City speed - 40 km/h -->
+    <wpt lat="59.4388" lon="24.7580">
+        <time>2026-02-11T10:00:20Z</time>
+        <name>City Street 2</name>
+    </wpt>
+    
+    <!-- Speeding! - 55 km/h -->
+    <wpt lat="59.4400" lon="24.7610">
+        <time>2026-02-11T10:00:25Z</time>
+        <name>Main Road - Speeding!</name>
+    </wpt>
+    
+    <!-- Speeding! - 60 km/h -->
+    <wpt lat="59.4415" lon="24.7650">
+        <time>2026-02-11T10:00:30Z</time>
+        <name>Main Road - Speeding!</name>
+    </wpt>
+    
+    <!-- Speeding! - 65 km/h -->
+    <wpt lat="59.4432" lon="24.7695">
+        <time>2026-02-11T10:00:35Z</time>
+        <name>Main Road - Over Limit!</name>
+    </wpt>
+    
+    <!-- Still speeding - 58 km/h -->
+    <wpt lat="59.4448" lon="24.7735">
+        <time>2026-02-11T10:00:40Z</time>
+        <name>Main Road - Speeding</name>
+    </wpt>
+    
+    <!-- Slowing - 45 km/h -->
+    <wpt lat="59.4460" lon="24.7765">
+        <time>2026-02-11T10:00:45Z</time>
+        <name>Slowing Down</name>
+    </wpt>
+    
+    <!-- Traffic - 35 km/h -->
+    <wpt lat="59.4470" lon="24.7790">
+        <time>2026-02-11T10:00:50Z</time>
+        <name>Traffic</name>
+    </wpt>
+    
+    <!-- Approaching stop - 20 km/h -->
+    <wpt lat="59.4476" lon="24.7805">
+        <time>2026-02-11T10:00:55Z</time>
+        <name>Approaching Stop</name>
+    </wpt>
+    
+    <!-- Slowing - 10 km/h -->
+    <wpt lat="59.4480" lon="24.7815">
+        <time>2026-02-11T10:01:00Z</time>
+        <name>Stopping</name>
+    </wpt>
+    
+    <!-- Stopped at destination -->
+    <wpt lat="59.4482" lon="24.7820">
+        <time>2026-02-11T10:01:05Z</time>
+        <name>Bus Stop - End</name>
+    </wpt>
+</gpx>
